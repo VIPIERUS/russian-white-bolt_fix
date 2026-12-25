@@ -1,46 +1,24 @@
 # WHITE_CIDR_RU_All
 # Source: https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-all.txt
 # Category: Nekoray / Nekobox
-# Updated: 2026-12-25 10:11:07 UTC
-# Total configs: 32
-# Protocols: VLESS=32, VMess=0, Trojan=0, SS=0, Other=0
+# Updated: 2026-12-25 18:39:06 UTC
+# Total configs: 10
+# Protocols: VLESS=10, VMess=0, Trojan=0, SS=0, Other=0
 # ================================================================
 
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Полная • Full
 # profile-update-interval: 1
-# Date/Time: 2026-12-25 / 11:33 (Moscow)
-# Количество: 32
+# Date/Time: 2026-12-25 / 20:58 (Moscow)
+# Количество: 10
 # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 
-vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?type=xhttp&security=tls&sni=2b10f340.ferrin.uk&path=%2Fai&mode=stream-one&fp=android#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%7C%20%5B%2ACIDR%5D%20Beeline
-vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?type=xhttp&security=tls&sni=2b10f340.ferrin.uk&path=%2Fai&mode=stream-one&fp=edge#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%7C%20%5B%2ACIDR%5D%20Beeline
-vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?type=xhttp&security=tls&sni=2b10f340.ferrin.uk&path=%2Fai&mode=stream-one&fp=firefox#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%7C%20%5B%2ACIDR%5D%20Beeline
-vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?type=xhttp&security=tls&sni=2b10f340.ferrin.uk&path=%2Fai&mode=stream-one&fp=safari#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%7C%20%5B%2ACIDR%5D%20Beeline
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=chrome#%F0%9F%87%B3%F0%9F%87%B4%20Norway%20%5B%2ACIDR%5D
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=android#%F0%9F%87%B3%F0%9F%87%B4%20Norway%20%7C%20%5B%2ACIDR%5D
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=edge#%F0%9F%87%B3%F0%9F%87%B4%20Norway%20%7C%20%5B%2ACIDR%5D
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=ios#%F0%9F%87%B3%F0%9F%87%B4%20Norway%20%7C%20%5B%2ACIDR%5D
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=qq#%F0%9F%87%B3%F0%9F%87%B4%20Norway%20%7C%20%5B%2ACIDR%5D
-vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?security=tls&sni=2b10f340.ferrin.uk&alpn=h2&type=xhttp&path=%2Fai&mode=stream-one&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B%2ACIDR%5D%20Beeline
-vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?security=tls&sni=2b10f340.ferrin.uk&alpn=h2&type=xhttp&path=%2Fai&mode=stream-one&fp=edge#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20Beeline
-vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?security=tls&sni=2b10f340.ferrin.uk&alpn=h2&type=xhttp&path=%2Fai&mode=stream-one&fp=ios#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20Beeline
-vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?security=tls&sni=2b10f340.ferrin.uk&alpn=h2&type=xhttp&path=%2Fai&mode=stream-one&fp=safari#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20Beeline
-vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?type=xhttp&security=tls&sni=2b10f340.ferrin.uk&path=%2Fai&mode=stream-one&fp=ios#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20Beeline
-vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?security=tls&sni=2b10f340.ferrin.uk&alpn=h2&type=xhttp&path=%2Fai&mode=stream-one&fp=android#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D%20Beeline
-vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&encryption=none&sni=b7090f8f.ferrin.uk&alpn=h2&path=%2F&mode=auto&allowInsecure=0&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20Beeline
-vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&encryption=none&sni=b7090f8f.ferrin.uk&alpn=h2&path=%2F&mode=auto&allowInsecure=0&fp=ios#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20Beeline
-vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&sni=b7090f8f.ferrin.uk&mode=auto&fp=android#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20Beeline
-vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&sni=b7090f8f.ferrin.uk&mode=auto&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20Beeline
-vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&sni=b7090f8f.ferrin.uk&mode=auto&fp=edge#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20Beeline
-vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&sni=b7090f8f.ferrin.uk&mode=auto&fp=ios#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20Beeline
-vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&sni=b7090f8f.ferrin.uk&mode=auto&fp=qq#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20Beeline
-vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&sni=b7090f8f.ferrin.uk&mode=auto&fp=safari#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20Beeline
-vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&encryption=none&sni=b7090f8f.ferrin.uk&alpn=h2&path=%2F&mode=auto&allowInsecure=0&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D%20Beeline
-vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&encryption=none&sni=b7090f8f.ferrin.uk&alpn=h2&path=%2F&mode=auto&allowInsecure=0&fp=qq#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D%20Beeline
-vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&encryption=none&sni=b7090f8f.ferrin.uk&alpn=h2&path=%2F&mode=auto&allowInsecure=0&fp=safari#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D%20Beeline
-vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&sni=b7090f8f.ferrin.uk&mode=auto&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D%20Beeline
-vless://32c77d10-bb4e-4603-a90d-bda9338b7c0e@sub.prekey.ru:443?type=ws&security=tls&sni=sub.prekey.ru&host=sub.prekey.ru&path=%2Fprekey-connect&encryption=none&allowInsecure=0&insecure=0&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D
-vless://32c77d10-bb4e-4603-a90d-bda9338b7c0e@sub.prekey.ru:443?type=ws&security=tls&sni=sub.prekey.ru&host=sub.prekey.ru&path=%2Fprekey-connect&encryption=none&allowInsecure=0&insecure=0&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D
-vless://32c77d10-bb4e-4603-a90d-bda9338b7c0e@sub.prekey.ru:443?type=ws&security=tls&sni=sub.prekey.ru&host=sub.prekey.ru&path=%2Fprekey-connect&encryption=none&allowInsecure=0&insecure=0&fp=android#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
-vless://32c77d10-bb4e-4603-a90d-bda9338b7c0e@sub.prekey.ru:443?type=ws&security=tls&sni=sub.prekey.ru&host=sub.prekey.ru&path=%2Fprekey-connect&encryption=none&allowInsecure=0&insecure=0&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
-vless://32c77d10-bb4e-4603-a90d-bda9338b7c0e@sub.prekey.ru:443?type=ws&security=tls&sni=sub.prekey.ru&host=sub.prekey.ru&path=%2Fprekey-connect&encryption=none&allowInsecure=0&insecure=0&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
+vless://630f82e2-b4bf-4733-94ed-be320b6880fc@fr.snow-forge.test-cdn-kkk.com:443?encryption=none&type=grpc&security=reality&sni=videos.amberzone.ru&pbk=-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw&sid=4e5986ad&serviceName=ads.x5.ru&fp=qq#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+vless://630f82e2-b4bf-4733-94ed-be320b6880fc@fr.snow-forge.test-cdn-kkk.com:443?encryption=none&type=grpc&security=reality&sni=videos.amberzone.ru&pbk=-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw&sid=4e5986ad&serviceName=ads.x5.ru&fp=chrome#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+vless://630f82e2-b4bf-4733-94ed-be320b6880fc@fr.snow-forge.test-cdn-kkk.com:443?encryption=none&type=grpc&security=reality&sni=videos.amberzone.ru&pbk=-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw&sid=4e5986ad&serviceName=ads.x5.ru&fp=edge#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+vless://630f82e2-b4bf-4733-94ed-be320b6880fc@fr.snow-forge.test-cdn-kkk.com:443?encryption=none&type=grpc&security=reality&sni=videos.amberzone.ru&pbk=-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw&sid=4e5986ad&serviceName=ads.x5.ru&fp=ios#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+vless://630f82e2-b4bf-4733-94ed-be320b6880fc@fr.snow-forge.test-cdn-kkk.com:443?encryption=none&type=grpc&security=reality&sni=videos.amberzone.ru&pbk=-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw&sid=4e5986ad&serviceName=ads.x5.ru&fp=safari#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+vless://e1f993d4-eb6d-000e-afb6-fdcfc6430f76@95.142.39.203:443?security=tls&sni=core.books-y79g.news-m3k2.darklinesrv.com&alpn=h2%2Chttp%2F1.1&type=grpc&serviceName=api.v1.ObjectmO0HLNc&fp=android#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
+vless://e1f993d4-eb6d-000e-afb6-fdcfc6430f76@95.142.39.203:443?security=tls&sni=core.books-y79g.news-m3k2.darklinesrv.com&alpn=h2%2Chttp%2F1.1&type=grpc&serviceName=api.v1.ObjectmO0HLNc&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
+vless://e1f993d4-eb6d-000e-afb6-fdcfc6430f76@95.142.39.203:443?security=tls&sni=core.books-y79g.news-m3k2.darklinesrv.com&alpn=h2%2Chttp%2F1.1&type=grpc&serviceName=api.v1.ObjectmO0HLNc&fp=edge#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
+vless://e1f993d4-eb6d-000e-afb6-fdcfc6430f76@95.142.39.203:443?security=tls&sni=core.books-y79g.news-m3k2.darklinesrv.com&alpn=h2%2Chttp%2F1.1&type=grpc&serviceName=api.v1.ObjectmO0HLNc&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
+vless://e1f993d4-eb6d-000e-afb6-fdcfc6430f76@95.142.39.203:443?security=tls&sni=core.books-y79g.news-m3k2.darklinesrv.com&alpn=h2%2Chttp%2F1.1&type=grpc&serviceName=api.v1.ObjectmO0HLNc&fp=qq#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
