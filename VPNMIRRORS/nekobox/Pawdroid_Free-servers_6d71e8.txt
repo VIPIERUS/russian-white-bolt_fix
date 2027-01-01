@@ -1,15 +1,19 @@
 # Pawdroid_Free-servers
 # Source: https://raw.githubusercontent.com/Pawdroid/Free-servers/refs/heads/main/sub
 # Category: Nekoray / Nekobox
-# Updated: 2026-12-31 21:19:51 UTC
-# Total configs: 7
-# Protocols: VLESS=7, VMess=0, Trojan=0, SS=0, Other=0
+# Updated: 2027-01-01 06:25:30 UTC
+# Total configs: 11
+# Protocols: VLESS=10, VMess=0, Trojan=0, SS=1, Other=0
 # ================================================================
 
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.82.61.124:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%E8%8B%B1%E5%9B%BD+V2CROSS.COM
-vless://159f66ab-622a-4760-9b41-3e4b6be8736f@85.10.147.85:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=vk.ru&fp=chrome&pbk=0fJjHaM598JLiE4O9esOI71L2kbend4mid_FxgVEfmA&sid=7c41e6ab7c162a95&type=tcp&headerType=none#%E6%B3%95%E5%9B%BD+AMEN%E7%BD%91%E7%BB%9C
-vless://a5073f2f-980e-4692-9228-2a9b9612641a@135.126.114.57:9443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=sirnichki.online&fp=firefox&pbk=WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g&sid=5df35bd583ca9bb0&spx=%2F&type=tcp&headerType=none#%E7%BE%8E%E5%9B%BD+V2CROSS.COM
-vless://a5073f2f-980e-4692-9228-2a9b9612641a@45.194.66.124:9443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=sirnichki.online&fp=firefox&pbk=WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g&sid=5df35bd583ca9bb0&type=tcp&headerType=none#%E5%8D%97%E9%9D%9E+V2CROSS.COM
-vless://a5073f2f-980e-4692-9228-2a9b9612641a@45.194.66.124:10443?encryption=none&security=reality&sni=sirnichki.online&fp=firefox&pbk=WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g&sid=5df35bd583ca9bb0&type=xhttp&host=sirnichki.online&path=%2F5c38d3715a329fcb&mode=auto#%E5%8D%97%E9%9D%9E+V2CROSS.COM
+vless://3021ba56-3ed4-40b4-93a1-d5f4cee3d119@18.239.83.102:443?&security=tls&fp=chrome&alpn=h3&sni=uk.marzex-special.sbs&type=xhttp#%E7%BE%8E%E5%9B%BD+%E9%BA%BB%E7%9C%81%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2
 vless://2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e@drdrqex.omegagr.online:8443?security=tls&type=xhttp&path=%2Forbit%2F23eeb53b95f6d87647c427f667c60530&host=drdrqex.omegagr.online&packetEncoding=none&alpn=h2&sni=drdrqex.omegagr.online&fp=chrome&mode=stream-up#%E6%B3%95%E5%9B%BD+OVH
-vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@143.246.195.157:8448?encryption=none&flow=xtls-rprx-vision&fp=chrome&headerType=none&pbk=ipT42Jd5c_HMbbi-x0Qt12BGl2lGfJuZ5Im87DMfNGI&security=reality&sid=497b9fa9b6050f45&sni=www.loopia.se&type=tcp#%E7%BE%8E%E5%9B%BD+Muskingum+College
+vless://e619af60-043e-4636-878e-0add35e36791@179.254.174.154:9471?encryption=none&security=reality&sni=dzen.ru&fp=firefox&pbk=FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik&sid=7062de7476118c96&spx=%2F&type=xhttp&path=%2Fapi%2Fv3%2Flv&mode=auto#%E5%B7%B4%E8%A5%BF+V2CROSS.COM
+vless://3021ba56-3ed4-40b4-93a1-d5f4cee3d119@18.239.83.225:443?&security=tls&fp=chrome&alpn=h3&sni=uk.marzex-special.sbs&type=xhttp#%E7%BE%8E%E5%9B%BD+%E9%BA%BB%E7%9C%81%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.109.228.106:19999?udp=1#%E7%BE%8E%E5%9B%BD+%E5%8D%8E%E7%9B%9B%E9%A1%BFCogent%E9%80%9A%E4%BF%A1%E5%85%AC%E5%8F%B8
+vless://3021ba56-3ed4-40b4-93a1-d5f4cee3d119@18.239.83.186:443?&security=tls&fp=chrome&alpn=h3&sni=uk.marzex-special.sbs&type=xhttp#%E7%BE%8E%E5%9B%BD+%E9%BA%BB%E7%9C%81%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2
+vless://159f66ab-622a-4760-9b41-3e4b6be8736f@85.10.147.85:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=vk.ru&fp=chrome&pbk=0fJjHaM598JLiE4O9esOI71L2kbend4mid_FxgVEfmA&sid=7c41e6ab7c162a95&type=tcp&headerType=none#%E6%B3%95%E5%9B%BD+AMEN%E7%BD%91%E7%BB%9C
+vless://8673eeae-6eb2-4161-bc64-eae476d74990@sg-sg-003.superfast-vpn.com:443?&security=reality&flow=xtls-rprx-vision&pbk=_Vh-CYHiog3kK0YFRlSAn3pqbZxzT2UMaEfdpzafhHY&sid=2a51b55c&fp=chrome&sni=www.googletagmanager.com&type=tcp&headerType=none&host=www.googletagmanager.com&path=%2F#%E5%8D%B0%E5%BA%A6+V2CROSS.COM
+vless://3021ba56-3ed4-40b4-93a1-d5f4cee3d119@18.239.83.151:443?&security=tls&fp=chrome&sni=uk.marzex-special.sbs&type=xhttp#%E7%BE%8E%E5%9B%BD+%E9%BA%BB%E7%9C%81%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2
+vless://3021ba56-3ed4-40b4-93a1-d5f4cee3d119@18.239.83.65:443?&security=tls&fp=chrome&alpn=h3&sni=uk.marzex-special.sbs&type=xhttp#%E7%BE%8E%E5%9B%BD+%E9%BA%BB%E7%9C%81%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2
+vless://3021ba56-3ed4-40b4-93a1-d5f4cee3d119@18.239.83.198:443?&security=tls&fp=chrome&alpn=h3&sni=uk.marzex-special.sbs&type=xhttp#%E7%BE%8E%E5%9B%BD+%E9%BA%BB%E7%9C%81%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2
